@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600&display=swap');
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{
+    width:1600px;
+    background:#0a0e14;
+    font-family:'Inter',sans-serif;
+    color:#e8e6df;
+  }
+  .poster{padding:56px 64px 64px;}
+
+  /* HEADER */
+  .head{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-end;
+    border-bottom:2px solid #d9a440;
+    padding-bottom:22px;
+    margin-bottom:36px;
+  }
+  .head-left .eyebrow{
+    font-size:13px;letter-spacing:0.18em;text-transform:uppercase;
+    color:#d9a440;font-weight:600;margin-bottom:8px;
+  }
+  .head-left h1{
+    font-family:'Oswald',sans-serif;font-size:52px;font-weight:700;
+    letter-spacing:-0.01em;color:#f4f2ea;
+  }
+  .head-right{text-align:right;font-size:13px;color:#9aa3b5;line-height:1.6;}
+  .head-right b{color:#e8e6df;font-weight:600;}
+
+  /* TOP STRIP: TITLE ODDS */
+  .title-strip{
+    display:flex;
+    gap:10px;
+    margin-bottom:40px;
+  }
+  .title-chip{
+    flex:1;
+    background:#11161f;
+    border:1px solid #262e3d;
+    border-radius:8px;
+    padding:14px 16px;
+    position:relative;
+    overflow:hidden;
+  }
+  .title-chip.rank1{border-color:#d9a440;background:#1a1610;}
+  .title-chip .rank{
+    font-family:'Oswald',sans-serif;font-size:11px;color:#6b7280;
+    text-transform:uppercase;letter-spacing:0.08em;margin-bottom:4px;
+  }
+  .title-chip.rank1 .rank{color:#d9a440;}
+  .title-chip .team{font-size:16px;font-weight:600;color:#f4f2ea;margin-bottom:2px;}
+  .title-chip .pct{font-family:'Oswald',sans-serif;font-size:24px;font-weight:700;color:#d9a440;}
+  .title-chip:not(.rank1) .pct{color:#7a98a3;}
+
+  /* GROUPS GRID */
+  .section-label{
+    font-family:'Oswald',sans-serif;font-size:15px;text-transform:uppercase;
+    letter-spacing:0.12em;color:#9aa3b5;font-weight:600;
+    margin-bottom:18px;border-bottom:1px solid #262e3d;padding-bottom:8px;
+  }
+  .groups-row{
+    display:grid;
+    grid-template-columns:repeat(6,1fr);
+    gap:12px;
+    margin-bottom:44px;
+  }
+  .gcard{
+    background:#11161f;border:1px solid #262e3d;border-radius:8px;
+    padding:12px 14px;
+  }
+  .gcard h4{
+    font-family:'Oswald',sans-serif;font-size:12px;text-transform:uppercase;
+    color:#6b7280;letter-spacing:0.08em;margin-bottom:8px;
+  }
+  .gteam{
+    display:flex;justify-content:space-between;align-items:center;
+    padding:4px 0;border-top:1px solid #1c222e;font-size:12.5px;
+  }
+  .gteam:first-of-type{border-top:none;}
+  .gteam.q1 .name{color:#d9a440;font-weight:600;}
+  .gteam.q2 .name{color:#3fb8c4;font-weight:600;}
+  .gteam:not(.q1):not(.q2) .name{color:#6b7280;}
+  .gteam .pct{font-family:'Oswald',sans-serif;font-size:11.5px;color:#9aa3b5;}
+
+  /* BRACKET PATH TO FINAL */
+  .bracket-wrap{
+    background:#11161f;border:1px solid #262e3d;border-radius:10px;
+    padding:32px 40px;
+  }
+  .bracket-cols{
+    display:grid;
+    grid-template-columns:1fr 1fr 1fr 1.3fr 1fr 1fr 1fr;
+    gap:0;
+    align-items:center;
+    position:relative;
+  }
+  .bcol{display:flex;flex-direction:column;gap:24px;}
+  .bcol-label{
+    font-family:'Oswald',sans-serif;font-size:10.5px;text-transform:uppercase;
+    letter-spacing:0.08em;color:#6b7280;text-align:center;margin-bottom:6px;
+  }
+  .bnode{
+    background:#161c28;border:1px solid #2d3648;border-radius:6px;
+    padding:8px 10px;font-size:11.5px;text-align:center;color:#9aa3b5;
+  }
+  .bnode.live{border-color:#d9a440;color:#f4f2ea;background:#1a1610;font-weight:600;}
+  .final-node{
+    background:#1a1610;border:2px solid #d9a440;border-radius:8px;
+    padding:18px 14px;text-align:center;
+  }
+  .final-node .vs-label{font-family:'Oswald',sans-serif;font-size:11px;color:#d9a440;
+    text-transform:uppercase;letter-spacing:0.1em;margin-bottom:8px;}
+  .final-node .team-line{font-size:18px;font-weight:700;color:#f4f2ea;margin:4px 0;}
+  .final-node .vs{font-size:11px;color:#6b7280;margin:2px 0;}
+  .champion-tag{
+    margin-top:10px;font-family:'Oswald',sans-serif;font-size:13px;
+    color:#0a0e14;background:#d9a440;border-radius:20px;padding:5px 14px;
+    display:inline-block;font-weight:700;letter-spacing:0.04em;
+  }
+
+  footer{
+    margin-top:36px;padding-top:18px;border-top:1px solid #262e3d;
+    font-size:11.5px;color:#6b7280;line-height:1.6;
+  }
+  footer b{color:#9aa3b5;}
+</style>
+</head>
+<body>
+<div class="poster">
+
+  <div class="head">
+    <div class="head-left">
+      <div class="eyebrow">Independent prediction model · Elo + Monte Carlo · updated every round</div>
+      <h1>World Cup 2026 — Tournament Map</h1>
+    </div>
+    <div class="head-right">
+      Snapshot: <b>Matchday 1–2</b>, June 19 2026<br>
+      Simulations: <b>10,000</b> per team, per update<br>
+      Model: <b>Elo rating + Monte Carlo bracket simulation</b>
+    </div>
+  </div>
+
+  <div class="title-strip" id="title-strip"></div>
+
+  <div class="section-label">Group stage — qualification odds (top two highlighted)</div>
+  <div class="groups-row" id="groups-row"></div>
+
+  <div class="section-label">Predicted path to the final</div>
+  <div class="bracket-wrap">
+    <div class="bracket-cols">
+      <div class="bcol">
+        <div class="bcol-label">Round of 16</div>
+        <div class="bnode">Argentina</div>
+        <div class="bnode">Austria</div>
+      </div>
+      <div class="bcol">
+        <div class="bcol-label">Quarterfinal</div>
+        <div class="bnode live">Argentina</div>
+        <div class="bnode">Netherlands</div>
+      </div>
+      <div class="bcol">
+        <div class="bcol-label">Semifinal</div>
+        <div class="bnode live">Argentina</div>
+        <div class="bnode">Spain</div>
+      </div>
+      <div class="bcol" style="align-items:center;">
+        <div class="bcol-label">Final</div>
+        <div class="final-node">
+          <div class="vs-label">Predicted final</div>
+          <div class="team-line">Argentina</div>
+          <div class="vs">vs</div>
+          <div class="team-line">France</div>
+          <div class="champion-tag">Argentina favored — 14.6%</div>
+        </div>
+      </div>
+      <div class="bcol">
+        <div class="bcol-label">Semifinal</div>
+        <div class="bnode live">France</div>
+        <div class="bnode">England</div>
+      </div>
+      <div class="bcol">
+        <div class="bcol-label">Quarterfinal</div>
+        <div class="bnode live">France</div>
+        <div class="bnode">Portugal</div>
+      </div>
+      <div class="bcol">
+        <div class="bcol-label">Round of 16</div>
+        <div class="bnode">France</div>
+        <div class="bnode">Brazil</div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <b>How to read this:</b> title odds and group qualification percentages come from a 10,000-run Monte Carlo simulation seeded by Elo ratings, which update after every real match. The "predicted path" shows the single most probable bracket outcome, not a guarantee — Argentina's 14.6% title odds means a 6-in-7 chance someone else wins. Full open-source model and live dashboard linked below.
+  </footer>
+
+</div>
+
+<script>
+const titleOdds = [
+  {team:"Argentina", pct:14.6, rank1:true},
+  {team:"France", pct:11.8},
+  {team:"Spain", pct:10.3},
+  {team:"England", pct:9.9},
+  {team:"Portugal", pct:8.9},
+  {team:"Brazil", pct:7.0},
+  {team:"Netherlands", pct:5.8},
+  {team:"Germany", pct:5.0},
+];
+const stripEl = document.getElementById('title-strip');
+titleOdds.forEach((t,i) => {
+  const div = document.createElement('div');
+  div.className = 'title-chip' + (t.rank1 ? ' rank1':'');
+  div.innerHTML = `<div class="rank">#${i+1} title odds</div><div class="team">${t.team}</div><div class="pct">${t.pct}%</div>`;
+  stripEl.appendChild(div);
+});
+
+const groups = {
+  A:[["Mexico",98.0,1],["South Korea",93.9,2],["South Africa",5.2,0],["Czech Republic",2.9,0]],
+  B:[["Switzerland",91.2,1],["Canada",58.4,2],["Bosnia and Herzegovina",27.3,0],["Qatar",23.2,0]],
+  C:[["Brazil",90.6,1],["Morocco",86.8,2],["Scotland",21.9,0],["Haiti",0.6,0]],
+  D:[["United States",91.9,1],["Australia",89.3,2],["Turkey",13.3,0],["Paraguay",5.5,0]],
+  E:[["Germany",98.0,1],["Ivory Coast",69.8,2],["Ecuador",24.4,0],["Curacao",7.7,0]],
+  F:[["Netherlands",92.1,1],["Japan",82.8,2],["Sweden",24.6,0],["Tunisia",0.6,0]],
+  G:[["Belgium",87.0,1],["Iran",54.2,2],["Egypt",44.7,0],["New Zealand",14.1,0]],
+  H:[["Spain",90.8,1],["Uruguay",66.8,2],["Cape Verde",24.4,0],["Saudi Arabia",18.0,0]],
+  I:[["France",99.1,1],["Norway",55.3,2],["Senegal",45.2,0],["Iraq",0.5,0]],
+  J:[["Argentina",99.7,1],["Austria",82.8,2],["Algeria",16.3,0],["Jordan",1.1,0]],
+  K:[["Portugal",96.0,1],["Colombia",90.0,2],["DR Congo",7.0,0],["Uzbekistan",7.0,0]],
+  L:[["England",91.6,1],["Croatia",84.4,2],["Panama",20.2,0],["Ghana",3.8,0]],
+};
+const gridEl = document.getElementById('groups-row');
+Object.keys(groups).sort().forEach(g => {
+  const card = document.createElement('div');
+  card.className = 'gcard';
+  let rows = groups[g].map(([name,pct,q]) => `
+    <div class="gteam ${q===1?'q1':q===2?'q2':''}">
+      <span class="name">${name}</span><span class="pct">${pct}%</span>
+    </div>`).join('');
+  card.innerHTML = `<h4>Group ${g}</h4>${rows}`;
+  gridEl.appendChild(card);
+});
+</script>
+</body>
+</html>

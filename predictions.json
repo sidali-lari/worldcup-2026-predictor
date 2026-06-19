@@ -1,0 +1,1293 @@
+{
+  "generated_at": "2026-06-19T12:06",
+  "n_sims": 10000,
+  "matches_played": 20,
+  "matches_upcoming": 7,
+  "ratings_table": [
+    {
+      "team": "Argentina",
+      "rating": 2103.0,
+      "starting_rating": 2100,
+      "delta": 3.0,
+      "group": "J"
+    },
+    {
+      "team": "France",
+      "rating": 2081.0,
+      "starting_rating": 2072,
+      "delta": 9.0,
+      "group": "I"
+    },
+    {
+      "team": "Spain",
+      "rating": 2070.9,
+      "starting_rating": 2086,
+      "delta": -15.1,
+      "group": "H"
+    },
+    {
+      "team": "England",
+      "rating": 2058,
+      "starting_rating": 2058,
+      "delta": 0,
+      "group": "L"
+    },
+    {
+      "team": "Portugal",
+      "rating": 2044,
+      "starting_rating": 2044,
+      "delta": 0,
+      "group": "K"
+    },
+    {
+      "team": "Brazil",
+      "rating": 2026.8,
+      "starting_rating": 2030,
+      "delta": -3.2,
+      "group": "C"
+    },
+    {
+      "team": "Netherlands",
+      "rating": 2009.3,
+      "starting_rating": 2016,
+      "delta": -6.7,
+      "group": "F"
+    },
+    {
+      "team": "Germany",
+      "rating": 1990.6,
+      "starting_rating": 1988,
+      "delta": 2.6,
+      "group": "E"
+    },
+    {
+      "team": "Belgium",
+      "rating": 1989.3,
+      "starting_rating": 2002,
+      "delta": -12.7,
+      "group": "G"
+    },
+    {
+      "team": "Croatia",
+      "rating": 1974,
+      "starting_rating": 1974,
+      "delta": 0,
+      "group": "L"
+    },
+    {
+      "team": "Morocco",
+      "rating": 1963.2,
+      "starting_rating": 1960,
+      "delta": 3.2,
+      "group": "C"
+    },
+    {
+      "team": "Colombia",
+      "rating": 1932,
+      "starting_rating": 1932,
+      "delta": 0,
+      "group": "K"
+    },
+    {
+      "team": "Mexico",
+      "rating": 1921.1,
+      "starting_rating": 1918,
+      "delta": 3.1,
+      "group": "A"
+    },
+    {
+      "team": "United States",
+      "rating": 1882.7,
+      "starting_rating": 1876,
+      "delta": 6.7,
+      "group": "D"
+    },
+    {
+      "team": "Uruguay",
+      "rating": 1876.8,
+      "starting_rating": 1890,
+      "delta": -13.2,
+      "group": "H"
+    },
+    {
+      "team": "Switzerland",
+      "rating": 1876,
+      "starting_rating": 1876,
+      "delta": 0,
+      "group": "B"
+    },
+    {
+      "team": "Japan",
+      "rating": 1868.7,
+      "starting_rating": 1862,
+      "delta": 6.7,
+      "group": "F"
+    },
+    {
+      "team": "Senegal",
+      "rating": 1839.0,
+      "starting_rating": 1848,
+      "delta": -9.0,
+      "group": "I"
+    },
+    {
+      "team": "Iran",
+      "rating": 1821.7,
+      "starting_rating": 1834,
+      "delta": -12.3,
+      "group": "G"
+    },
+    {
+      "team": "South Korea",
+      "rating": 1811.3,
+      "starting_rating": 1806,
+      "delta": 5.3,
+      "group": "A"
+    },
+    {
+      "team": "Austria",
+      "rating": 1784.3,
+      "starting_rating": 1778,
+      "delta": 6.3,
+      "group": "J"
+    },
+    {
+      "team": "Australia",
+      "rating": 1771.6,
+      "starting_rating": 1750,
+      "delta": 21.6,
+      "group": "D"
+    },
+    {
+      "team": "Ecuador",
+      "rating": 1761.7,
+      "starting_rating": 1792,
+      "delta": -30.3,
+      "group": "E"
+    },
+    {
+      "team": "Turkey",
+      "rating": 1742.4,
+      "starting_rating": 1764,
+      "delta": -21.6,
+      "group": "D"
+    },
+    {
+      "team": "Norway",
+      "rating": 1717.8,
+      "starting_rating": 1708,
+      "delta": 9.8,
+      "group": "I"
+    },
+    {
+      "team": "Panama",
+      "rating": 1694,
+      "starting_rating": 1694,
+      "delta": 0,
+      "group": "L"
+    },
+    {
+      "team": "Canada",
+      "rating": 1685.2,
+      "starting_rating": 1694,
+      "delta": -8.8,
+      "group": "B"
+    },
+    {
+      "team": "Egypt",
+      "rating": 1636.7,
+      "starting_rating": 1624,
+      "delta": 12.7,
+      "group": "G"
+    },
+    {
+      "team": "Algeria",
+      "rating": 1635.0,
+      "starting_rating": 1638,
+      "delta": -3.0,
+      "group": "J"
+    },
+    {
+      "team": "Scotland",
+      "rating": 1621.8,
+      "starting_rating": 1610,
+      "delta": 11.8,
+      "group": "C"
+    },
+    {
+      "team": "Paraguay",
+      "rating": 1561.3,
+      "starting_rating": 1568,
+      "delta": -6.7,
+      "group": "D"
+    },
+    {
+      "team": "Ivory Coast",
+      "rating": 1556.3,
+      "starting_rating": 1526,
+      "delta": 30.3,
+      "group": "E"
+    },
+    {
+      "team": "Sweden",
+      "rating": 1539.7,
+      "starting_rating": 1512,
+      "delta": 27.7,
+      "group": "F"
+    },
+    {
+      "team": "Tunisia",
+      "rating": 1512.3,
+      "starting_rating": 1540,
+      "delta": -27.7,
+      "group": "F"
+    },
+    {
+      "team": "Cape Verde",
+      "rating": 1495.1,
+      "starting_rating": 1480,
+      "delta": 15.1,
+      "group": "H"
+    },
+    {
+      "team": "Saudi Arabia",
+      "rating": 1493.2,
+      "starting_rating": 1480,
+      "delta": 13.2,
+      "group": "H"
+    },
+    {
+      "team": "New Zealand",
+      "rating": 1492.3,
+      "starting_rating": 1480,
+      "delta": 12.3,
+      "group": "G"
+    },
+    {
+      "team": "Czech Republic",
+      "rating": 1491.9,
+      "starting_rating": 1498,
+      "delta": -6.1,
+      "group": "A"
+    },
+    {
+      "team": "Bosnia and Herzegovina",
+      "rating": 1488.8,
+      "starting_rating": 1480,
+      "delta": 8.8,
+      "group": "B"
+    },
+    {
+      "team": "Qatar",
+      "rating": 1480,
+      "starting_rating": 1480,
+      "delta": 0,
+      "group": "B"
+    },
+    {
+      "team": "DR Congo",
+      "rating": 1480,
+      "starting_rating": 1480,
+      "delta": 0,
+      "group": "K"
+    },
+    {
+      "team": "Uzbekistan",
+      "rating": 1480,
+      "starting_rating": 1480,
+      "delta": 0,
+      "group": "K"
+    },
+    {
+      "team": "Ghana",
+      "rating": 1480,
+      "starting_rating": 1480,
+      "delta": 0,
+      "group": "L"
+    },
+    {
+      "team": "South Africa",
+      "rating": 1477.6,
+      "starting_rating": 1480,
+      "delta": -2.4,
+      "group": "A"
+    },
+    {
+      "team": "Curacao",
+      "rating": 1477.4,
+      "starting_rating": 1480,
+      "delta": -2.6,
+      "group": "E"
+    },
+    {
+      "team": "Jordan",
+      "rating": 1473.7,
+      "starting_rating": 1480,
+      "delta": -6.3,
+      "group": "J"
+    },
+    {
+      "team": "Iraq",
+      "rating": 1470.2,
+      "starting_rating": 1480,
+      "delta": -9.8,
+      "group": "I"
+    },
+    {
+      "team": "Haiti",
+      "rating": 1468.2,
+      "starting_rating": 1480,
+      "delta": -11.8,
+      "group": "C"
+    }
+  ],
+  "title_odds": [
+    {
+      "team": "Argentina",
+      "pct": 14.6,
+      "group": "J"
+    },
+    {
+      "team": "France",
+      "pct": 11.8,
+      "group": "I"
+    },
+    {
+      "team": "Spain",
+      "pct": 10.3,
+      "group": "H"
+    },
+    {
+      "team": "England",
+      "pct": 9.9,
+      "group": "L"
+    },
+    {
+      "team": "Portugal",
+      "pct": 8.9,
+      "group": "K"
+    },
+    {
+      "team": "Brazil",
+      "pct": 7.0,
+      "group": "C"
+    },
+    {
+      "team": "Netherlands",
+      "pct": 5.8,
+      "group": "F"
+    },
+    {
+      "team": "Germany",
+      "pct": 5.0,
+      "group": "E"
+    },
+    {
+      "team": "Belgium",
+      "pct": 4.9,
+      "group": "G"
+    },
+    {
+      "team": "Croatia",
+      "pct": 4.2,
+      "group": "L"
+    },
+    {
+      "team": "Morocco",
+      "pct": 3.5,
+      "group": "C"
+    },
+    {
+      "team": "Colombia",
+      "pct": 2.9,
+      "group": "K"
+    },
+    {
+      "team": "Mexico",
+      "pct": 2.4,
+      "group": "A"
+    },
+    {
+      "team": "United States",
+      "pct": 1.6,
+      "group": "D"
+    },
+    {
+      "team": "Uruguay",
+      "pct": 1.4,
+      "group": "H"
+    },
+    {
+      "team": "Switzerland",
+      "pct": 1.4,
+      "group": "B"
+    },
+    {
+      "team": "Japan",
+      "pct": 1.3,
+      "group": "F"
+    },
+    {
+      "team": "Senegal",
+      "pct": 0.7,
+      "group": "I"
+    },
+    {
+      "team": "South Korea",
+      "pct": 0.6,
+      "group": "A"
+    },
+    {
+      "team": "Iran",
+      "pct": 0.5,
+      "group": "G"
+    },
+    {
+      "team": "Australia",
+      "pct": 0.4,
+      "group": "D"
+    },
+    {
+      "team": "Austria",
+      "pct": 0.4,
+      "group": "J"
+    },
+    {
+      "team": "Ecuador",
+      "pct": 0.3,
+      "group": "E"
+    },
+    {
+      "team": "Turkey",
+      "pct": 0.2,
+      "group": "D"
+    },
+    {
+      "team": "Norway",
+      "pct": 0.1,
+      "group": "I"
+    },
+    {
+      "team": "Panama",
+      "pct": 0.1,
+      "group": "L"
+    },
+    {
+      "team": "Canada",
+      "pct": 0.1,
+      "group": "B"
+    },
+    {
+      "team": "Ivory Coast",
+      "pct": 0.0,
+      "group": "E"
+    },
+    {
+      "team": "Egypt",
+      "pct": 0.0,
+      "group": "G"
+    },
+    {
+      "team": "Scotland",
+      "pct": 0.0,
+      "group": "C"
+    },
+    {
+      "team": "DR Congo",
+      "pct": 0.0,
+      "group": "K"
+    },
+    {
+      "team": "Algeria",
+      "pct": 0.0,
+      "group": "J"
+    },
+    {
+      "team": "Bosnia and Herzegovina",
+      "pct": 0.0,
+      "group": "B"
+    }
+  ],
+  "groups": {
+    "A": [
+      {
+        "team": "Mexico",
+        "rating": 1921.1,
+        "qualify_pct": 98.0,
+        "win_group_pct": 67.2
+      },
+      {
+        "team": "South Korea",
+        "rating": 1811.3,
+        "qualify_pct": 93.9,
+        "win_group_pct": 32.8
+      },
+      {
+        "team": "South Africa",
+        "rating": 1477.6,
+        "qualify_pct": 5.2,
+        "win_group_pct": 0
+      },
+      {
+        "team": "Czech Republic",
+        "rating": 1491.9,
+        "qualify_pct": 2.9,
+        "win_group_pct": 0.0
+      }
+    ],
+    "B": [
+      {
+        "team": "Switzerland",
+        "rating": 1876,
+        "qualify_pct": 91.2,
+        "win_group_pct": 73.6
+      },
+      {
+        "team": "Canada",
+        "rating": 1685.2,
+        "qualify_pct": 58.4,
+        "win_group_pct": 16.1
+      },
+      {
+        "team": "Bosnia and Herzegovina",
+        "rating": 1488.8,
+        "qualify_pct": 27.3,
+        "win_group_pct": 5.2
+      },
+      {
+        "team": "Qatar",
+        "rating": 1480,
+        "qualify_pct": 23.2,
+        "win_group_pct": 5.1
+      }
+    ],
+    "C": [
+      {
+        "team": "Brazil",
+        "rating": 2026.8,
+        "qualify_pct": 90.6,
+        "win_group_pct": 53.4
+      },
+      {
+        "team": "Morocco",
+        "rating": 1963.2,
+        "qualify_pct": 86.8,
+        "win_group_pct": 41.0
+      },
+      {
+        "team": "Scotland",
+        "rating": 1621.8,
+        "qualify_pct": 21.9,
+        "win_group_pct": 5.4
+      },
+      {
+        "team": "Haiti",
+        "rating": 1468.2,
+        "qualify_pct": 0.6,
+        "win_group_pct": 0.2
+      }
+    ],
+    "D": [
+      {
+        "team": "United States",
+        "rating": 1882.7,
+        "qualify_pct": 91.9,
+        "win_group_pct": 65.9
+      },
+      {
+        "team": "Australia",
+        "rating": 1771.6,
+        "qualify_pct": 89.3,
+        "win_group_pct": 32.0
+      },
+      {
+        "team": "Turkey",
+        "rating": 1742.4,
+        "qualify_pct": 13.3,
+        "win_group_pct": 1.6
+      },
+      {
+        "team": "Paraguay",
+        "rating": 1561.3,
+        "qualify_pct": 5.5,
+        "win_group_pct": 0.5
+      }
+    ],
+    "E": [
+      {
+        "team": "Germany",
+        "rating": 1990.6,
+        "qualify_pct": 98.0,
+        "win_group_pct": 91.1
+      },
+      {
+        "team": "Ivory Coast",
+        "rating": 1556.3,
+        "qualify_pct": 69.8,
+        "win_group_pct": 7.7
+      },
+      {
+        "team": "Ecuador",
+        "rating": 1761.7,
+        "qualify_pct": 24.4,
+        "win_group_pct": 1.0
+      },
+      {
+        "team": "Curacao",
+        "rating": 1477.4,
+        "qualify_pct": 7.7,
+        "win_group_pct": 0.2
+      }
+    ],
+    "F": [
+      {
+        "team": "Netherlands",
+        "rating": 2009.3,
+        "qualify_pct": 92.1,
+        "win_group_pct": 58.9
+      },
+      {
+        "team": "Japan",
+        "rating": 1868.7,
+        "qualify_pct": 82.8,
+        "win_group_pct": 32.9
+      },
+      {
+        "team": "Sweden",
+        "rating": 1539.7,
+        "qualify_pct": 24.6,
+        "win_group_pct": 7.8
+      },
+      {
+        "team": "Tunisia",
+        "rating": 1512.3,
+        "qualify_pct": 0.6,
+        "win_group_pct": 0.4
+      }
+    ],
+    "G": [
+      {
+        "team": "Belgium",
+        "rating": 1989.3,
+        "qualify_pct": 87.0,
+        "win_group_pct": 60.6
+      },
+      {
+        "team": "Iran",
+        "rating": 1821.7,
+        "qualify_pct": 54.2,
+        "win_group_pct": 24.1
+      },
+      {
+        "team": "Egypt",
+        "rating": 1636.7,
+        "qualify_pct": 44.7,
+        "win_group_pct": 11.5
+      },
+      {
+        "team": "New Zealand",
+        "rating": 1492.3,
+        "qualify_pct": 14.1,
+        "win_group_pct": 3.8
+      }
+    ],
+    "H": [
+      {
+        "team": "Spain",
+        "rating": 2070.9,
+        "qualify_pct": 90.8,
+        "win_group_pct": 66.7
+      },
+      {
+        "team": "Uruguay",
+        "rating": 1876.8,
+        "qualify_pct": 66.8,
+        "win_group_pct": 26.2
+      },
+      {
+        "team": "Cape Verde",
+        "rating": 1495.1,
+        "qualify_pct": 24.4,
+        "win_group_pct": 3.5
+      },
+      {
+        "team": "Saudi Arabia",
+        "rating": 1493.2,
+        "qualify_pct": 18.0,
+        "win_group_pct": 3.6
+      }
+    ],
+    "I": [
+      {
+        "team": "France",
+        "rating": 2081.0,
+        "qualify_pct": 99.1,
+        "win_group_pct": 88.1
+      },
+      {
+        "team": "Norway",
+        "rating": 1717.8,
+        "qualify_pct": 55.3,
+        "win_group_pct": 10.7
+      },
+      {
+        "team": "Senegal",
+        "rating": 1839.0,
+        "qualify_pct": 45.2,
+        "win_group_pct": 1.2
+      },
+      {
+        "team": "Iraq",
+        "rating": 1470.2,
+        "qualify_pct": 0.5,
+        "win_group_pct": 0.1
+      }
+    ],
+    "J": [
+      {
+        "team": "Argentina",
+        "rating": 2103.0,
+        "qualify_pct": 99.7,
+        "win_group_pct": 89.1
+      },
+      {
+        "team": "Austria",
+        "rating": 1784.3,
+        "qualify_pct": 82.8,
+        "win_group_pct": 10.5
+      },
+      {
+        "team": "Algeria",
+        "rating": 1635.0,
+        "qualify_pct": 16.3,
+        "win_group_pct": 0.3
+      },
+      {
+        "team": "Jordan",
+        "rating": 1473.7,
+        "qualify_pct": 1.1,
+        "win_group_pct": 0.1
+      }
+    ],
+    "K": [
+      {
+        "team": "Portugal",
+        "rating": 2044,
+        "qualify_pct": 96.0,
+        "win_group_pct": 63.2
+      },
+      {
+        "team": "Colombia",
+        "rating": 1932,
+        "qualify_pct": 90.0,
+        "win_group_pct": 34.7
+      },
+      {
+        "team": "DR Congo",
+        "rating": 1480,
+        "qualify_pct": 7.0,
+        "win_group_pct": 1.0
+      },
+      {
+        "team": "Uzbekistan",
+        "rating": 1480,
+        "qualify_pct": 7.0,
+        "win_group_pct": 1.0
+      }
+    ],
+    "L": [
+      {
+        "team": "England",
+        "rating": 2058,
+        "qualify_pct": 91.6,
+        "win_group_pct": 58.6
+      },
+      {
+        "team": "Croatia",
+        "rating": 1974,
+        "qualify_pct": 84.4,
+        "win_group_pct": 36.6
+      },
+      {
+        "team": "Panama",
+        "rating": 1694,
+        "qualify_pct": 20.2,
+        "win_group_pct": 4.3
+      },
+      {
+        "team": "Ghana",
+        "rating": 1480,
+        "qualify_pct": 3.8,
+        "win_group_pct": 0.5
+      }
+    ]
+  },
+  "advancement_odds": [
+    {
+      "team": "Argentina",
+      "group": "J",
+      "semifinal_pct": 36.4,
+      "final_pct": 23.5,
+      "title_pct": 14.6,
+      "r32_pct": 100.0
+    },
+    {
+      "team": "France",
+      "group": "I",
+      "semifinal_pct": 33.3,
+      "final_pct": 20.3,
+      "title_pct": 11.8,
+      "r32_pct": 100.0
+    },
+    {
+      "team": "Spain",
+      "group": "H",
+      "semifinal_pct": 30.6,
+      "final_pct": 17.9,
+      "title_pct": 10.3,
+      "r32_pct": 97.0
+    },
+    {
+      "team": "England",
+      "group": "L",
+      "semifinal_pct": 29.5,
+      "final_pct": 17.7,
+      "title_pct": 9.9,
+      "r32_pct": 98.4
+    },
+    {
+      "team": "Portugal",
+      "group": "K",
+      "semifinal_pct": 27.6,
+      "final_pct": 16.2,
+      "title_pct": 8.9,
+      "r32_pct": 99.2
+    },
+    {
+      "team": "Brazil",
+      "group": "C",
+      "semifinal_pct": 24.5,
+      "final_pct": 13.5,
+      "title_pct": 7.0,
+      "r32_pct": 98.4
+    },
+    {
+      "team": "Netherlands",
+      "group": "F",
+      "semifinal_pct": 23.0,
+      "final_pct": 11.7,
+      "title_pct": 5.8,
+      "r32_pct": 98.6
+    },
+    {
+      "team": "Germany",
+      "group": "E",
+      "semifinal_pct": 21.9,
+      "final_pct": 10.9,
+      "title_pct": 5.0,
+      "r32_pct": 100.0
+    },
+    {
+      "team": "Belgium",
+      "group": "G",
+      "semifinal_pct": 19.7,
+      "final_pct": 10.0,
+      "title_pct": 4.9,
+      "r32_pct": 95.3
+    },
+    {
+      "team": "Croatia",
+      "group": "L",
+      "semifinal_pct": 18.6,
+      "final_pct": 9.1,
+      "title_pct": 4.2,
+      "r32_pct": 95.8
+    },
+    {
+      "team": "Morocco",
+      "group": "C",
+      "semifinal_pct": 17.4,
+      "final_pct": 8.0,
+      "title_pct": 3.5,
+      "r32_pct": 97.7
+    },
+    {
+      "team": "Colombia",
+      "group": "K",
+      "semifinal_pct": 14.1,
+      "final_pct": 6.7,
+      "title_pct": 2.9,
+      "r32_pct": 97.1
+    },
+    {
+      "team": "Mexico",
+      "group": "A",
+      "semifinal_pct": 14.0,
+      "final_pct": 5.9,
+      "title_pct": 2.4,
+      "r32_pct": 99.7
+    },
+    {
+      "team": "United States",
+      "group": "D",
+      "semifinal_pct": 11.1,
+      "final_pct": 4.3,
+      "title_pct": 1.6,
+      "r32_pct": 99.8
+    },
+    {
+      "team": "Switzerland",
+      "group": "B",
+      "semifinal_pct": 10.5,
+      "final_pct": 3.8,
+      "title_pct": 1.4,
+      "r32_pct": 97.4
+    },
+    {
+      "team": "Uruguay",
+      "group": "H",
+      "semifinal_pct": 9.4,
+      "final_pct": 3.7,
+      "title_pct": 1.4,
+      "r32_pct": 83.8
+    },
+    {
+      "team": "Japan",
+      "group": "F",
+      "semifinal_pct": 10.1,
+      "final_pct": 3.8,
+      "title_pct": 1.3,
+      "r32_pct": 95.3
+    },
+    {
+      "team": "Senegal",
+      "group": "I",
+      "semifinal_pct": 7.0,
+      "final_pct": 2.5,
+      "title_pct": 0.7,
+      "r32_pct": 83.9
+    },
+    {
+      "team": "South Korea",
+      "group": "A",
+      "semifinal_pct": 7.0,
+      "final_pct": 2.1,
+      "title_pct": 0.6,
+      "r32_pct": 98.5
+    },
+    {
+      "team": "Iran",
+      "group": "G",
+      "semifinal_pct": 5.4,
+      "final_pct": 1.7,
+      "title_pct": 0.5,
+      "r32_pct": 72.9
+    },
+    {
+      "team": "Australia",
+      "group": "D",
+      "semifinal_pct": 5.3,
+      "final_pct": 1.5,
+      "title_pct": 0.4,
+      "r32_pct": 98.9
+    },
+    {
+      "team": "Austria",
+      "group": "J",
+      "semifinal_pct": 5.2,
+      "final_pct": 1.4,
+      "title_pct": 0.4,
+      "r32_pct": 97.9
+    },
+    {
+      "team": "Ecuador",
+      "group": "E",
+      "semifinal_pct": 3.0,
+      "final_pct": 1.0,
+      "title_pct": 0.3,
+      "r32_pct": 65.8
+    },
+    {
+      "team": "Turkey",
+      "group": "D",
+      "semifinal_pct": 2.6,
+      "final_pct": 0.8,
+      "title_pct": 0.2,
+      "r32_pct": 55.6
+    },
+    {
+      "team": "Canada",
+      "group": "B",
+      "semifinal_pct": 1.9,
+      "final_pct": 0.4,
+      "title_pct": 0.1,
+      "r32_pct": 74.6
+    },
+    {
+      "team": "Norway",
+      "group": "I",
+      "semifinal_pct": 3.1,
+      "final_pct": 0.7,
+      "title_pct": 0.1,
+      "r32_pct": 97.0
+    },
+    {
+      "team": "Panama",
+      "group": "L",
+      "semifinal_pct": 1.7,
+      "final_pct": 0.4,
+      "title_pct": 0.1,
+      "r32_pct": 58.6
+    },
+    {
+      "team": "South Africa",
+      "group": "A",
+      "semifinal_pct": 0.0,
+      "final_pct": 0.0,
+      "title_pct": 0.0,
+      "r32_pct": 10.6
+    },
+    {
+      "team": "Czech Republic",
+      "group": "A",
+      "semifinal_pct": 0.0,
+      "final_pct": 0.0,
+      "title_pct": 0.0,
+      "r32_pct": 7.7
+    },
+    {
+      "team": "Bosnia and Herzegovina",
+      "group": "B",
+      "semifinal_pct": 0.3,
+      "final_pct": 0.0,
+      "title_pct": 0.0,
+      "r32_pct": 49.0
+    },
+    {
+      "team": "Qatar",
+      "group": "B",
+      "semifinal_pct": 0.1,
+      "final_pct": 0.0,
+      "title_pct": 0.0,
+      "r32_pct": 44.5
+    },
+    {
+      "team": "Haiti",
+      "group": "C",
+      "semifinal_pct": 0.0,
+      "final_pct": 0.0,
+      "title_pct": 0.0,
+      "r32_pct": 4.3
+    },
+    {
+      "team": "Scotland",
+      "group": "C",
+      "semifinal_pct": 1.0,
+      "final_pct": 0.2,
+      "title_pct": 0.0,
+      "r32_pct": 77.3
+    },
+    {
+      "team": "Paraguay",
+      "group": "D",
+      "semifinal_pct": 0.2,
+      "final_pct": 0.0,
+      "title_pct": 0.0,
+      "r32_pct": 18.2
+    },
+    {
+      "team": "Curacao",
+      "group": "E",
+      "semifinal_pct": 0.1,
+      "final_pct": 0.0,
+      "title_pct": 0.0,
+      "r32_pct": 14.6
+    },
+    {
+      "team": "Ivory Coast",
+      "group": "E",
+      "semifinal_pct": 0.8,
+      "final_pct": 0.2,
+      "title_pct": 0.0,
+      "r32_pct": 92.5
+    },
+    {
+      "team": "Sweden",
+      "group": "F",
+      "semifinal_pct": 0.6,
+      "final_pct": 0.1,
+      "title_pct": 0.0,
+      "r32_pct": 95.4
+    },
+    {
+      "team": "Tunisia",
+      "group": "F",
+      "semifinal_pct": 0.0,
+      "final_pct": 0.0,
+      "title_pct": 0.0,
+      "r32_pct": 3.8
+    },
+    {
+      "team": "Egypt",
+      "group": "G",
+      "semifinal_pct": 1.1,
+      "final_pct": 0.2,
+      "title_pct": 0.0,
+      "r32_pct": 68.1
+    },
+    {
+      "team": "New Zealand",
+      "group": "G",
+      "semifinal_pct": 0.1,
+      "final_pct": 0.0,
+      "title_pct": 0.0,
+      "r32_pct": 30.1
+    },
+    {
+      "team": "Cape Verde",
+      "group": "H",
+      "semifinal_pct": 0.2,
+      "final_pct": 0.0,
+      "title_pct": 0.0,
+      "r32_pct": 47.6
+    },
+    {
+      "team": "Saudi Arabia",
+      "group": "H",
+      "semifinal_pct": 0.1,
+      "final_pct": 0.0,
+      "title_pct": 0.0,
+      "r32_pct": 41.9
+    },
+    {
+      "team": "Iraq",
+      "group": "I",
+      "semifinal_pct": 0.0,
+      "final_pct": 0.0,
+      "title_pct": 0.0,
+      "r32_pct": 3.0
+    },
+    {
+      "team": "Algeria",
+      "group": "J",
+      "semifinal_pct": 0.8,
+      "final_pct": 0.1,
+      "title_pct": 0.0,
+      "r32_pct": 46.4
+    },
+    {
+      "team": "Jordan",
+      "group": "J",
+      "semifinal_pct": 0.1,
+      "final_pct": 0.0,
+      "title_pct": 0.0,
+      "r32_pct": 13.2
+    },
+    {
+      "team": "DR Congo",
+      "group": "K",
+      "semifinal_pct": 0.1,
+      "final_pct": 0.0,
+      "title_pct": 0.0,
+      "r32_pct": 30.3
+    },
+    {
+      "team": "Uzbekistan",
+      "group": "K",
+      "semifinal_pct": 0.1,
+      "final_pct": 0.0,
+      "title_pct": 0.0,
+      "r32_pct": 29.6
+    },
+    {
+      "team": "Ghana",
+      "group": "L",
+      "semifinal_pct": 0.0,
+      "final_pct": 0.0,
+      "title_pct": 0.0,
+      "r32_pct": 15.0
+    }
+  ],
+  "recent_results": [
+    {
+      "date": "2026-06-14",
+      "team_a": "Netherlands",
+      "team_b": "Japan",
+      "score_a": "2",
+      "score_b": "2",
+      "stage": "Group F"
+    },
+    {
+      "date": "2026-06-14",
+      "team_a": "Sweden",
+      "team_b": "Tunisia",
+      "score_a": "5",
+      "score_b": "1",
+      "stage": "Group F"
+    },
+    {
+      "date": "2026-06-15",
+      "team_a": "Belgium",
+      "team_b": "Egypt",
+      "score_a": "1",
+      "score_b": "1",
+      "stage": "Group G"
+    },
+    {
+      "date": "2026-06-15",
+      "team_a": "Iran",
+      "team_b": "New Zealand",
+      "score_a": "2",
+      "score_b": "2",
+      "stage": "Group G"
+    },
+    {
+      "date": "2026-06-15",
+      "team_a": "Spain",
+      "team_b": "Cape Verde",
+      "score_a": "0",
+      "score_b": "0",
+      "stage": "Group H"
+    },
+    {
+      "date": "2026-06-15",
+      "team_a": "Saudi Arabia",
+      "team_b": "Uruguay",
+      "score_a": "1",
+      "score_b": "1",
+      "stage": "Group H"
+    },
+    {
+      "date": "2026-06-16",
+      "team_a": "France",
+      "team_b": "Senegal",
+      "score_a": "3",
+      "score_b": "1",
+      "stage": "Group I"
+    },
+    {
+      "date": "2026-06-16",
+      "team_a": "Norway",
+      "team_b": "Iraq",
+      "score_a": "4",
+      "score_b": "1",
+      "stage": "Group I"
+    },
+    {
+      "date": "2026-06-16",
+      "team_a": "Argentina",
+      "team_b": "Algeria",
+      "score_a": "3",
+      "score_b": "0",
+      "stage": "Group J"
+    },
+    {
+      "date": "2026-06-17",
+      "team_a": "Austria",
+      "team_b": "Jordan",
+      "score_a": "3",
+      "score_b": "1",
+      "stage": "Group J"
+    }
+  ]
+}

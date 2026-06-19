@@ -1,0 +1,28 @@
+date,team_a,team_b,score_a,score_b,stage
+2026-06-11,Mexico,South Africa,2,0,Group A
+2026-06-11,South Korea,Czech Republic,2,1,Group A
+2026-06-18,Czech Republic,South Africa,1,1,Group A
+2026-06-12,Canada,Bosnia and Herzegovina,1,1,Group B
+2026-06-13,Brazil,Morocco,1,1,Group C
+2026-06-13,Scotland,Haiti,1,0,Group C
+2026-06-12,United States,Paraguay,4,1,Group D
+2026-06-13,Australia,Turkey,2,0,Group D
+2026-06-14,Germany,Curacao,7,1,Group E
+2026-06-14,Ivory Coast,Ecuador,1,0,Group E
+2026-06-14,Netherlands,Japan,2,2,Group F
+2026-06-14,Sweden,Tunisia,5,1,Group F
+2026-06-15,Belgium,Egypt,1,1,Group G
+2026-06-15,Iran,New Zealand,2,2,Group G
+2026-06-15,Spain,Cape Verde,0,0,Group H
+2026-06-15,Saudi Arabia,Uruguay,1,1,Group H
+2026-06-16,France,Senegal,3,1,Group I
+2026-06-16,Norway,Iraq,4,1,Group I
+2026-06-16,Argentina,Algeria,3,0,Group J
+2026-06-17,Austria,Jordan,3,1,Group J
+2026-06-18,Mexico,South Korea,,,Group A
+2026-06-18,Switzerland,Bosnia and Herzegovina,,,Group B
+2026-06-18,Canada,Qatar,,,Group B
+2026-06-19,Scotland,Morocco,,,Group C
+2026-06-19,Brazil,Haiti,,,Group C
+2026-06-19,United States,Australia,,,Group D
+2026-06-19,Turkey,Paraguay,,,Group D
